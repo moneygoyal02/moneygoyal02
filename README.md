@@ -12,7 +12,7 @@
 
 **[Paperloom](https://paperloom.moneygoyal.in/)** started with a server, a database and a queue. I took all three out. Now you can use all 43 PDF tools in your browser without uploading a file.
 
-**[Packetloom](https://github.com/moneygoyal02/Packetloom)** is a download manager I’m building with Rust and Tauri. If my Wi-Fi drops at 99%, I only want to download the last 1%.
+**[Packetloom](https://packetloom.moneygoyal.in/)** is a download manager I’m building with Rust and Tauri. If my Wi-Fi drops at 99%, I only want to download the last 1%.
 
 <p align="center">
   <img src="./assets/quests.svg" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%.">
