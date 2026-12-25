@@ -14,8 +14,10 @@
 
 **[Packetloom](https://packetloom.moneygoyal.in/)** is a download manager I’m building with Rust and Tauri. If my Wi-Fi drops at 99%, I only want to download the last 1%.
 
+**Human Anatomy 3D** is a 3D atlas of the human body that runs in the browser, built on open datasets: 3,114 structures you can peel, section and dissect, plus a female body I segmented from a CT scan myself. No anatomist has checked it yet, and the viewer says so on every structure. Not public yet.
+
 <p align="center">
-  <img src="./assets/quests.svg" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%.">
+  <img src="./assets/quests.svg" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%. Anatomy 3D: 67% modelled, checked by an anatomist: 0.">
 </p>
 
 <img src="./assets/loadout.svg" width="100%" alt="Loadout">
