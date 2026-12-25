@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/rooftop.svg" width="100%" alt="Money Goyal · Player 02 · Jalandhar, India. An astronaut codes on a rooftop under a ringed planet; a tiny moon rides the ring, the city lights flicker, and a small snake called Byte keeps him company.">
+  <img src="./assets/rooftop.svg" width="100%" alt="Money Goyal · Jalandhar, India. An astronaut codes on a rooftop under a ringed planet; a tiny moon rides the ring, the city lights flicker, and a small snake called Byte keeps him company.">
 </p>
 
 <p align="center">
   <a href="https://www.moneygoyal.in/"><img src="./assets/portfolio.svg" width="32%" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/money-goyal"><img src="./assets/linkedin.svg" width="32%" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/_money.goyal_/"><img src="./assets/instagram.svg" width="32%" alt="Instagram"></a>
+  <a href="https://www.instagram.com/_moneygoyal/"><img src="./assets/instagram.svg" width="32%" alt="Instagram"></a>
 </p>
 
 <img src="./assets/desk.svg" width="100%" alt="On my desk">
