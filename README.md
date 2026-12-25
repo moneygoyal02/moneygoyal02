@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.moneygoyal.in/"><img src="./assets/portfolio.svg" width="32%" alt="Portfolio"></a>
+  <a href="https://www.moneygoyal.in/"><img src="./assets/portfolio.svg" width="32%" alt="Me"></a>
   <a href="https://www.linkedin.com/in/money-goyal"><img src="./assets/linkedin.svg" width="32%" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/_moneygoyal/"><img src="./assets/instagram.svg" width="32%" alt="Instagram"></a>
 </p>
