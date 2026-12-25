@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/rooftop.svg" width="100%" alt="Money Goyal · Jalandhar, India. An astronaut codes on a rooftop under a ringed planet; a tiny moon rides the ring, the city lights flicker, and a small snake called Byte keeps him company.">
+  <img src="./assets/rooftop.svg" width="100%" alt="Money Goyal. An astronaut codes on a rooftop under a ringed planet; a tiny moon rides the ring, the city lights flicker, and a small snake called Byte keeps him company.">
 </p>
 
 <p align="center">
