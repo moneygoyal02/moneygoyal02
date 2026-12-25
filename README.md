@@ -19,7 +19,7 @@
 **[Meridian](https://portfolio.moneygoyal.in/)** is a portfolio you drive: an island with a city, a mountain road and an airfield, where the east is half a day ahead of the west. Made for fun, still in progress, already drivable.
 
 <p align="center">
-  <img src="./assets/quests.svg" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%. Anatomy 3D: in progress, 67%. Meridian: in progress, 80%, already drivable.">
+  <img src="./assets/quests.svg?v=2" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%. Anatomy 3D: in progress, 67%. Meridian: in progress, 80%, already drivable.">
 </p>
 
 <img src="./assets/loadout.svg" width="100%" alt="Loadout">
