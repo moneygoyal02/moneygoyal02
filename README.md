@@ -36,8 +36,8 @@ That little snake on the roof is Byte. He eats my contributions one square at a 
   </picture>
 </p>
 
-<details>
-  <summary><img src="./assets/backpack.svg" width="21" align="center" alt=""> &nbsp;<strong>Open backpack</strong> · GitHub stats</summary>
+<details open>
+  <summary><img src="./assets/backpack.svg" width="21" align="center" alt=""> &nbsp;<strong>Backpack</strong> · GitHub stats</summary>
   <br>
   <p align="center">
     <img width="340" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=moneygoyal02&amp;count_private=true&amp;theme=react&amp;border_radius=10&amp;background=10162E&amp;border=323F62&amp;stroke=323F62&amp;ring=C1A3FF&amp;fire=FFCA71&amp;currStreakNum=F0F5FF&amp;sideNums=ECF1FF&amp;currStreakLabel=71F6CD&amp;sideLabels=71F6CD&amp;dates=B7C4E1" alt="Contribution count, current streak and longest streak">
