@@ -1,0 +1,46 @@
+# Renders the rooftop hero and the skyline with Bathinda's real time + weather and the last year of
+# contributions, then publishes them to the `live` branch (single orphan commit, like the snake).
+name: Live rooftop
+
+on:
+  schedule:
+    - cron: "11 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - ".github/workflows/live.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-rooftop
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render the rooftop and the skyline for Bathinda, right now
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/live.py
+
+      - name: Publish to the live branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: live
+          build_dir: dist
+          jekyll: false
+          commit_message: "live: Bathinda, right now"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
