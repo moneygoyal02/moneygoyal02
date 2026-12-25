@@ -10,7 +10,7 @@
 
 <img src="./assets/desk.svg" width="100%" alt="On my desk">
 
-**[Paperloom](https://paperloom.moneygoyal.in/)** ([source](https://github.com/moneygoyal02/paperloom)) started with a server, a database and a queue. I took all three out. Now you can use all 43 PDF tools in your browser without uploading a file.
+**[Paperloom](https://paperloom.moneygoyal.in/)** started with a server, a database and a queue. I took all three out. Now you can use all 43 PDF tools in your browser without uploading a file.
 
 **[Packetloom](https://github.com/moneygoyal02/Packetloom)** is a download manager I’m building with Rust and Tauri. If my Wi-Fi drops at 99%, I only want to download the last 1%.
 
