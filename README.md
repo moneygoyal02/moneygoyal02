@@ -16,8 +16,10 @@
 
 **[Human Anatomy 3D](https://hb.moneygoyal.in/)** is a 3D atlas of the human body that runs in your browser: 3,114 structures you can peel, section and dissect.
 
+**Meridian** is a portfolio you drive: an island with a city, a mountain road and an airfield, where the east is half a day ahead of the west. Made for fun.
+
 <p align="center">
-  <img src="./assets/quests.svg" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%. Anatomy 3D: in progress, 67%.">
+  <img src="./assets/quests.svg" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%. Anatomy 3D: in progress, 67%. Meridian: side quest complete, made for fun.">
 </p>
 
 <img src="./assets/loadout.svg" width="100%" alt="Loadout">
