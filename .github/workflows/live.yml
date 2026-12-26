@@ -6,7 +6,10 @@ on:
   schedule:                      # two slots per hour; GitHub's scheduler is best-effort and often late
     - cron: "23 * * * *"
     - cron: "53 * * * *"
-  workflow_dispatch:
+  workflow_dispatch:           # also triggered from outside (cron-job.org) because GitHub's cron is unreliable
+  workflow_run:                # and whenever the snake workflow runs, since its cron does fire now and then
+    workflows: ["Generate Snake"]
+    types: [completed]
   push:
     branches: [main]
     paths:
