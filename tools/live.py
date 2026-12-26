@@ -20,6 +20,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import hero  # noqa: E402
 import footer  # noqa: E402
+import cards  # noqa: E402
 
 CITY = "BATHINDA"
 LAT, LON = 30.211, 74.9455
@@ -102,6 +103,109 @@ def fetch_contributions():
     return days
 
 
+# ------------------------------------------------------------------ GitHub stats
+MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
+
+
+def graphql(token, query, variables):
+    body = json.dumps({"query": query, "variables": variables}).encode("utf-8")
+    data = json.loads(get("https://api.github.com/graphql", {"Authorization": f"bearer {token}", "Content-Type": "application/json"}, body))
+    if "errors" in data:
+        raise RuntimeError(data["errors"])
+    return data["data"]
+
+
+def _date_label(d, with_year=False):
+    s = f"{MONTHS[d.month - 1]} {d.day}"
+    return f"{s} {d.year}" if with_year else s
+
+
+def _streaks(days, today):
+    """days: sorted [{date, count}] -> (current, longest) as (n, start, end)."""
+    by_date = {dt.date.fromisoformat(d["date"]): d["count"] for d in days}
+    if not by_date:
+        return (0, None, None), (0, None, None)
+    # longest
+    longest, run_start, best = 0, None, (0, None, None)
+    prev_active = False
+    for day in sorted(by_date):
+        if by_date[day] > 0:
+            if not prev_active:
+                run_start = day
+            run_len = (day - run_start).days + 1
+            if run_len > best[0]:
+                best = (run_len, run_start, day)
+            prev_active = True
+        else:
+            prev_active = False
+    # current: count back from today (today may still be empty)
+    end = today if by_date.get(today, 0) > 0 else today - dt.timedelta(days=1)
+    n, day = 0, end
+    while by_date.get(day, 0) > 0:
+        n += 1
+        day -= dt.timedelta(days=1)
+    current = (n, day + dt.timedelta(days=1), end) if n else (0, None, None)
+    return current, best
+
+
+def fetch_stats(token, local):
+    user = graphql(token, "query($login:String!){user(login:$login){createdAt followers{totalCount} "
+                          "repositories(first:100, ownerAffiliations:OWNER, privacy:PUBLIC){totalCount nodes{name isFork stargazerCount "
+                          "languages(first:10, orderBy:{field:SIZE, direction:DESC}){edges{size node{name color}}}}}}}",
+                   {"login": LOGIN})["user"]
+    created = dt.datetime.fromisoformat(user["createdAt"].replace("Z", "+00:00"))
+    # all-time daily contributions, one calendar per year
+    days, prs, issues = [], 0, 0
+    year_start = created
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    while year_start < now_utc:
+        year_end = min(year_start + dt.timedelta(days=365), now_utc)
+        col = graphql(token, "query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){contributionsCollection(from:$from,to:$to){"
+                             "totalPullRequestContributions totalIssueContributions contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}",
+                      {"login": LOGIN, "from": year_start.isoformat(), "to": year_end.isoformat()})["user"]["contributionsCollection"]
+        prs += col["totalPullRequestContributions"]
+        issues += col["totalIssueContributions"]
+        for w in col["contributionCalendar"]["weeks"]:
+            for d in w["contributionDays"]:
+                days.append({"date": d["date"], "count": d["contributionCount"]})
+        year_start = year_end
+    seen, uniq = set(), []
+    for d in sorted(days, key=lambda d: d["date"]):
+        if d["date"] not in seen:
+            seen.add(d["date"])
+            uniq.append(d)
+    days = uniq
+    today = local.date()
+    current, longest = _streaks(days, today)
+    # languages by bytes across public, non-fork repos (HTML excluded like the old card)
+    sizes, colours = {}, {}
+    for repo in user["repositories"]["nodes"]:
+        if repo["isFork"]:
+            continue
+        for edge in repo["languages"]["edges"]:
+            name = edge["node"]["name"]
+            if name in ("HTML",):
+                continue
+            sizes[name] = sizes.get(name, 0) + edge["size"]
+            colours[name] = edge["node"]["color"] or "#8f9bc4"
+    total_bytes = sum(sizes.values()) or 1
+    langs = [{"name": n, "pct": round(100 * s / total_bytes, 1), "color": colours[n]}
+             for n, s in sorted(sizes.items(), key=lambda kv: -kv[1])[:6]]
+    rng_label = lambda s: ("" if s[1] is None else
+                           f"{_date_label(s[1])} - {_date_label(s[2], with_year=s[2].year != today.year)}")
+    return {
+        "total": sum(d["count"] for d in days),
+        "since": f"{MONTHS[created.month - 1]} {created.year}",
+        "current": {"n": current[0], "range": rng_label(current)},
+        "longest": {"n": longest[0], "range": rng_label(longest)},
+        "stars": sum(r["stargazerCount"] for r in user["repositories"]["nodes"]),
+        "prs": prs, "issues": issues,
+        "repos": user["repositories"]["totalCount"], "followers": user["followers"]["totalCount"],
+        "languages": langs,
+        "updated": f"{today.day} {MONTHS[today.month - 1]} {local.strftime('%H:%M')}",
+    }
+
+
 def main():
     local = now_local()
     state = {"phase": "evening", "weather": "clear", "moon_phase": round(moon_phase(local), 4),
@@ -123,7 +227,18 @@ def main():
     except Exception as exc:
         print("contributions unavailable:", exc)
         days = []
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    stats = None
+    if token:
+        try:
+            stats = fetch_stats(token, local)
+            state["stats"] = {k: v for k, v in stats.items() if k != "languages"}
+        except Exception as exc:
+            print("stats unavailable:", exc)
     DIST.mkdir(parents=True, exist_ok=True)
+    if stats:
+        (DIST / "stats.svg").write_text(cards.build_stats(stats), encoding="utf-8")
+        (DIST / "languages.svg").write_text(cards.build_languages(stats), encoding="utf-8")
     (DIST / "rooftop.svg").write_text(hero.build(state), encoding="utf-8")
     (DIST / "night.svg").write_text(footer.build({**state, "days": days}), encoding="utf-8")
     (DIST / "state.json").write_text(json.dumps(state, indent=2), encoding="utf-8")
