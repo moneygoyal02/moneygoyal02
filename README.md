@@ -50,7 +50,7 @@ That little snake on the roof is Byte. He eats my contributions one square at a 
 </details>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/night.svg" width="100%" alt="After lunch, Byte naps beside the backpack. Every window in the skyline is one day of the last year, lit by how much I committed that day; the seven windows of Byte's building are this week.">
+  <a href="https://github.com/moneygoyal02/moneygoyal02/blob/live/BYTE.md"><img src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/night.svg" width="100%" alt="After lunch, Byte naps beside the backpack. Every window in the skyline is one day of the last year, lit by how much I committed that day; the seven windows of Byte's building are this week."></a>
 </p>
 
 <p align="center"><sub>Every window in that skyline is a day of the last year, lit by how much I committed. Byte's building is this week. The sky is Bathinda's, right now.</sub></p>
