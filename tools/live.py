@@ -206,28 +206,26 @@ def fetch_stats(token, local):
     }
 
 
-def fetch_events(token):
+def fetch_recent_repos(token):
+    """Public repos ordered by their last push (pushed_at is immediate; the events feed lags by hours)."""
     headers = {"Authorization": f"Bearer {token}"} if token else {}
-    return json.loads(get(f"https://api.github.com/users/{LOGIN}/events/public?per_page=100", headers))
-
-
-def latest_push(events):
-    """Most recent public PushEvent -> (repo name, age label, minutes) or None."""
-    for ev in events:
-        if ev.get("type") != "PushEvent" or ev["repo"]["name"].lower() == f"{LOGIN}/{LOGIN}".lower():
+    repos = json.loads(get(f"https://api.github.com/users/{LOGIN}/repos?sort=pushed&per_page=20", headers))
+    out = []
+    for r in repos:
+        if r["name"].lower() == LOGIN.lower() or not r.get("pushed_at"):
             continue  # pushes to the profile repo itself are not interesting
-        repo = ev["repo"]["name"].split("/", 1)[-1]
-        when = dt.datetime.fromisoformat(ev["created_at"].replace("Z", "+00:00"))
-        age = dt.datetime.now(dt.timezone.utc) - when
-        minutes = int(age.total_seconds() // 60)
-        if minutes < 60:
-            label = f"{max(minutes, 1)}M AGO"
-        elif minutes < 48 * 60:
-            label = f"{minutes // 60}H AGO"
-        else:
-            label = f"{minutes // (60 * 24)}D AGO"
-        return repo, label, minutes
-    return None
+        out.append((r["name"], dt.datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00"))))
+    out.sort(key=lambda t: t[1], reverse=True)
+    return out
+
+
+def age_label(when):
+    minutes = int((dt.datetime.now(dt.timezone.utc) - when).total_seconds() // 60)
+    if minutes < 60:
+        return f"{max(minutes, 1)}M AGO", minutes
+    if minutes < 48 * 60:
+        return f"{minutes // 60}H AGO", minutes
+    return f"{minutes // (60 * 24)}D AGO", minutes
 
 
 # ------------------------------------------------------------------ Byte's diary
@@ -363,21 +361,17 @@ def main():
             state["stats"] = {k: v for k, v in stats.items() if k != "languages"}
         except Exception as exc:
             print("stats unavailable:", exc)
-    events, today_repos = [], []
+    today_repos = []
     try:
-        events = fetch_events(token)
-        latest = latest_push(events)
-        if latest:
-            repo, age, minutes = latest
-            state["latest_push"] = {"repo": repo, "age": age}
+        recent = fetch_recent_repos(token)
+        if recent:
+            repo, when = recent[0]
+            age, minutes = age_label(when)
+            state["latest_push"] = {"repo": repo, "age": age, "at": when.isoformat(timespec="minutes")}
             state["caption2"] = (f"PUSHING TO {repo.upper()} · {age}" if minutes < 6 * 60 else f"LAST PUSH: {repo.upper()} · {age}")
-        for ev in events:
-            if ev.get("type") == "PushEvent":
-                when = dt.datetime.fromisoformat(ev["created_at"].replace("Z", "+00:00")).astimezone(dt.timezone(TZ_OFFSET))
-                if when.date() == local.date() and ev["repo"]["name"].lower() != f"{LOGIN}/{LOGIN}".lower():
-                    today_repos.append(ev["repo"]["name"].split("/", 1)[-1])
+        today_repos = [name for name, when in recent if when.astimezone(dt.timezone(TZ_OFFSET)).date() == local.date()]
     except Exception as exc:
-        print("events unavailable:", exc)
+        print("repos unavailable:", exc)
     state.update(byte_state(days, stats, local))
     try:
         state["diary_days"] = update_diary(token, state, local, state["today_count"], today_repos)
