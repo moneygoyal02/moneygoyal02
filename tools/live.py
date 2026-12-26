@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import hero  # noqa: E402
 import footer  # noqa: E402
 import cards  # noqa: E402
+import sky  # noqa: E402
 
 CITY = "BATHINDA"
 LAT, LON = 30.211, 74.9455
@@ -75,6 +76,30 @@ def phase_for(local, sunrise, sunset):
     if sunset + 35 * m <= t or t.hour < 1:
         return "evening" if t.hour >= 17 or t.hour < 1 else "night"
     return "night"
+
+
+def sun_altitude(when_utc):
+    """Low-precision solar altitude in degrees for Bathinda (Meeus)."""
+    jd = sky.julian_date(when_utc)
+    t = (jd - 2451545.0) / 36525
+    l0 = (280.46646 + 36000.76983 * t) % 360
+    m = math.radians((357.52911 + 35999.05029 * t) % 360)
+    c = (1.914602 - 0.004817 * t) * math.sin(m) + 0.019993 * math.sin(2 * m) + 0.000289 * math.sin(3 * m)
+    lon = math.radians(l0 + c - 0.00569)
+    eps = math.radians(23.439291 - 0.0130042 * t)
+    ra = math.degrees(math.atan2(math.cos(eps) * math.sin(lon), math.cos(lon))) % 360
+    dec = math.degrees(math.asin(math.sin(eps) * math.sin(lon)))
+    alt, _ = sky.alt_az(ra, dec, jd, LAT, LON)
+    return alt
+
+
+def phase_from_sun(local):
+    alt = sun_altitude(local.astimezone(dt.timezone.utc))
+    if alt > 3:
+        return "day"
+    if alt > -8:
+        return "dawn" if local.hour < 12 else "dusk"
+    return "evening" if (local.hour >= 17 or local.hour < 1) else "night"
 
 
 def moon_phase(when):
@@ -334,11 +359,11 @@ def byte_state(days, stats, local):
 
 def main():
     local = now_local()
-    state = {"phase": "evening", "weather": "clear", "moon_phase": round(moon_phase(local), 4),
+    state = {"phase": phase_from_sun(local), "weather": "clear", "moon_phase": round(moon_phase(local), 4),
              "seed": local.hour + local.day * 24, "generated": local.isoformat(timespec="minutes")}
     try:
         w = fetch_weather()
-        state["phase"] = phase_for(local, w["sunrise"], w["sunset"])
+        state["sun_altitude"] = round(sun_altitude(local.astimezone(dt.timezone.utc)), 1)
         state["weather"] = w["kind"]
         state["temp"] = w["temp"]
         state["weather_label"] = w["label"]
@@ -381,6 +406,12 @@ def main():
     if stats:
         (DIST / "stats.svg").write_text(cards.build_stats(stats), encoding="utf-8")
         (DIST / "languages.svg").write_text(cards.build_languages(stats), encoding="utf-8")
+    else:
+        for name in ("stats.svg", "languages.svg"):
+            previous = load_live_file(token, name)
+            if previous:
+                (DIST / name).write_text(previous, encoding="utf-8")
+                print("carried forward", name)
     state["utc"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
     state["lat"], state["lon"] = LAT, LON
     (DIST / "rooftop.svg").write_text(hero.build(state), encoding="utf-8")
