@@ -206,10 +206,13 @@ def fetch_stats(token, local):
     }
 
 
-def fetch_latest_push(token):
-    """Most recent public PushEvent -> (repo name, age label) or None."""
+def fetch_events(token):
     headers = {"Authorization": f"Bearer {token}"} if token else {}
-    events = json.loads(get(f"https://api.github.com/users/{LOGIN}/events/public?per_page=100", headers))
+    return json.loads(get(f"https://api.github.com/users/{LOGIN}/events/public?per_page=100", headers))
+
+
+def latest_push(events):
+    """Most recent public PushEvent -> (repo name, age label, minutes) or None."""
     for ev in events:
         if ev.get("type") != "PushEvent" or ev["repo"]["name"].lower() == f"{LOGIN}/{LOGIN}".lower():
             continue  # pushes to the profile repo itself are not interesting
@@ -225,6 +228,93 @@ def fetch_latest_push(token):
             label = f"{minutes // (60 * 24)}D AGO"
         return repo, label, minutes
     return None
+
+
+# ------------------------------------------------------------------ Byte's diary
+def load_live_file(token, name):
+    """Previous version of a file on the live branch (carried forward run to run)."""
+    try:
+        if token:
+            data = json.loads(get(f"https://api.github.com/repos/{LOGIN}/{LOGIN}/contents/{name}?ref=live",
+                                  {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}))
+            import base64
+            return base64.b64decode(data["content"]).decode("utf-8")
+        return get(f"https://raw.githubusercontent.com/{LOGIN}/{LOGIN}/live/{name}")
+    except Exception as exc:
+        print(f"no previous {name}:", exc)
+        return None
+
+
+def _time_of_day(hour):
+    return "morning" if hour < 12 else "afternoon" if hour < 17 else "evening" if hour < 21 else "night"
+
+
+def describe_weather(entry):
+    seq = []
+    for hour, label in entry.get("weather", []):
+        if not seq or seq[-1][1] != label.lower():
+            seq.append((hour, label.lower()))
+    if not seq:
+        return ""
+    if len(seq) == 1:
+        text_ = f"{seq[0][1]} all {_time_of_day(seq[0][0]) if len(entry.get('weather', [])) < 4 else 'day'}"
+    else:
+        parts = [f"{seq[0][1]} in the {_time_of_day(seq[0][0])}"]
+        parts += [f"{l} by the {_time_of_day(h)}" for h, l in seq[1:3]]
+        text_ = ", ".join(parts)
+    temps = entry.get("temps", [])
+    if temps:
+        lo, hi = min(temps), max(temps)
+        text_ += f", {lo} °C" if lo == hi else f", {lo}–{hi} °C"
+    return text_
+
+
+def diary_line(date_iso, entry, is_today):
+    day = dt.date.fromisoformat(date_iso)
+    count = int(entry.get("count", 0))
+    repos = sorted(set(entry.get("repos", [])))
+    repo_text = ""
+    if repos:
+        repo_text = " in " + (", ".join(repos[:-1]) + " and " + repos[-1] if len(repos) > 1 else repos[0])
+    if count == 0:
+        meal = "nothing to eat yet, still waiting" if is_today else "went to bed hungry, no commits"
+    else:
+        meal = f"{'has eaten' if is_today else 'ate'} {count} commit{'s' if count != 1 else ''}{repo_text}"
+        if is_today:
+            meal += " so far"
+    bits = [meal]
+    weather = describe_weather(entry)
+    if weather:
+        bits.append(weather)
+    streak = int(entry.get("streak", 0))
+    if count > 0 and streak > 1:
+        bits.append(f"fed {streak} days in a row" + (" 🎉" if streak in (7, 30, 100, 365) else ""))
+    return f"- **{day.strftime('%d %b %Y')}** — " + "; ".join(bits) + "."
+
+
+def update_diary(token, state, local, today_count, today_repos):
+    try:
+        diary = json.loads(load_live_file(token, "diary.json") or "{}")
+    except Exception:
+        diary = {}
+    today = local.date().isoformat()
+    entry = diary.get(today, {"weather": [], "temps": [], "repos": [], "count": 0, "streak": 0})
+    if state.get("weather_label"):
+        entry["weather"].append([local.hour, state["weather_label"]])
+    if "temp" in state:
+        entry["temps"].append(state["temp"])
+    entry["repos"] = sorted(set(entry.get("repos", [])) | set(today_repos))
+    entry["count"] = today_count
+    entry["streak"] = state.get("streak", 0)
+    diary[today] = entry
+    lines = [diary_line(d, diary[d], d == today) for d in sorted(diary, reverse=True)]
+    md = ("# Byte's diary\n\n"
+          "*One line a day, written by a small snake on a rooftop in Bathinda. He eats commits. Newest first.*\n\n"
+          + "\n".join(lines) + "\n")
+    DIST.mkdir(parents=True, exist_ok=True)
+    (DIST / "diary.json").write_text(json.dumps(diary, indent=1), encoding="utf-8")
+    (DIST / "BYTE.md").write_text(md, encoding="utf-8")
+    return len(diary)
 
 
 def byte_state(days, stats, local):
@@ -273,15 +363,26 @@ def main():
             state["stats"] = {k: v for k, v in stats.items() if k != "languages"}
         except Exception as exc:
             print("stats unavailable:", exc)
+    events, today_repos = [], []
     try:
-        latest = fetch_latest_push(token)
+        events = fetch_events(token)
+        latest = latest_push(events)
         if latest:
             repo, age, minutes = latest
             state["latest_push"] = {"repo": repo, "age": age}
             state["caption2"] = (f"PUSHING TO {repo.upper()} · {age}" if minutes < 6 * 60 else f"LAST PUSH: {repo.upper()} · {age}")
+        for ev in events:
+            if ev.get("type") == "PushEvent":
+                when = dt.datetime.fromisoformat(ev["created_at"].replace("Z", "+00:00")).astimezone(dt.timezone(TZ_OFFSET))
+                if when.date() == local.date() and ev["repo"]["name"].lower() != f"{LOGIN}/{LOGIN}".lower():
+                    today_repos.append(ev["repo"]["name"].split("/", 1)[-1])
     except Exception as exc:
         print("events unavailable:", exc)
     state.update(byte_state(days, stats, local))
+    try:
+        state["diary_days"] = update_diary(token, state, local, state["today_count"], today_repos)
+    except Exception as exc:
+        print("diary unavailable:", exc)
     DIST.mkdir(parents=True, exist_ok=True)
     if stats:
         (DIST / "stats.svg").write_text(cards.build_stats(stats), encoding="utf-8")
