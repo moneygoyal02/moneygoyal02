@@ -2,6 +2,8 @@
   <img src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/rooftop.svg" width="100%" alt="Money Goyal. An astronaut codes on a rooftop under a ringed planet; a tiny moon rides the ring, the city lights flicker, a strip of contribution squares glows under the name, and a small snake called Byte keeps him company. The scene shows Bathinda's real time and weather, re-rendered every hour.">
 </p>
 
+<p align="center"><sub>The sky over the rooftop is the real sky over Bathinda right now — the bright stars, their constellations and the Moon where they actually are, redrawn every hour. The ringed planet is the only thing I made up.</sub></p>
+
 <p align="center">
   <a href="https://www.moneygoyal.in/"><img src="./assets/portfolio.svg" width="32%" alt="Me"></a>
   <a href="https://www.linkedin.com/in/money-goyal"><img src="./assets/linkedin.svg" width="32%" alt="LinkedIn"></a>

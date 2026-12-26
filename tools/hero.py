@@ -9,6 +9,7 @@ state keys (all optional, defaults = plain evening, clear):
   seed       : int, for the random choices
 """
 
+import datetime as dt
 import json
 import math
 import random
@@ -16,6 +17,7 @@ import re
 from pathlib import Path
 
 from svgkit import rect, caps_text, animate_discrete, fmt, bitmap_paths
+import sky
 
 HERE = Path(__file__).resolve().parent
 TEMPLATE = HERE / "templates" / "rooftop.svg"
@@ -53,6 +55,9 @@ STYLE = """
 @keyframes drift{0%{transform:translate(0,0)}100%{transform:translate(2600px,0)}}
 .live{animation:live 1.6s steps(1) infinite}
 @keyframes live{0%,55%{opacity:1}56%,100%{opacity:.25}}
+.rs{animation:rs 4s steps(3) infinite}
+@keyframes rs{0%,100%{opacity:.5}45%,60%{opacity:1}}
+.spark{animation:twinkle 4s steps(3) infinite}
 """
 
 
@@ -163,7 +168,7 @@ def layer_squares(x0=127, y0=352, size=16, pitch=24, count=42, period=3.6):
                    f'{animate_discrete("fill", frames, period, begin=f"-{(count - i) * 0.085:.3f}s")}</rect>')
     star = '<path d="M3 0h1v2h1v1h2v1H5v1H4v2H3V5H2V4H0V3h2V2h1Z" fill="#f5f7ff"/>'
     for dx, delay in ((count * pitch + 14, -1.1), (-30, -2.3)):
-        out.append(f'<g transform="translate({x0 + dx} {y0 + 1}) scale(2)" class="tw" style="animation-delay:{delay}s;animation-duration:3.1s">{star}</g>')
+        out.append(f'<g transform="translate({x0 + dx} {y0 + 1}) scale(2)" class="spark" style="animation-delay:{delay}s;animation-duration:3.1s">{star}</g>')
     return "".join(out)
 
 
@@ -287,7 +292,14 @@ def build(state=None):
 
     extra_style = STYLE
     if star_opacity < 1:
-        extra_style += ".tw{opacity:%s}.shower,.shower2{display:%s}" % (fmt(star_opacity), "none" if star_opacity < 0.5 else "inline")
+        extra_style += ".shower,.shower2{display:%s}" % ("none" if star_opacity < 0.5 else "inline")
+    # the real sky replaces the decorative overlay stars
+    when_utc = state.get("utc") or dt.datetime.now(dt.timezone.utc)
+    if isinstance(when_utc, str):
+        when_utc = dt.datetime.fromisoformat(when_utc)
+    sky_layer, sky_info = sky.layer_sky(when_utc, state.get("lat", 30.211), state.get("lon", 74.9455), phase, weather,
+                                        state.get("moon_phase", 0.5), rng)
+    extra_style += ".tw{display:none}"
     defs = ('<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>' + phase_defs())
 
     layers = (
@@ -305,7 +317,10 @@ def build(state=None):
     )
     svg = svg.replace("</style>", extra_style + "</style>", 1)
     svg = svg.replace("</defs>", defs + "</defs>", 1)
+    image_end = svg.index("/>", svg.index("<image ")) + 2
+    svg = svg[:image_end] + sky_layer + svg[image_end:]
     assert svg.endswith("</g></svg>")
+    build.last_sky_info = sky_info
     return svg[: -len("</g></svg>")] + layers + "</g></svg>"
 
 

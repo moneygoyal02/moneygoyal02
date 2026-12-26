@@ -387,7 +387,10 @@ def main():
     if stats:
         (DIST / "stats.svg").write_text(cards.build_stats(stats), encoding="utf-8")
         (DIST / "languages.svg").write_text(cards.build_languages(stats), encoding="utf-8")
+    state["utc"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+    state["lat"], state["lon"] = LAT, LON
     (DIST / "rooftop.svg").write_text(hero.build(state), encoding="utf-8")
+    state["sky"] = getattr(hero.build, "last_sky_info", None)
     (DIST / "night.svg").write_text(footer.build({**state, "days": days}), encoding="utf-8")
     (DIST / "state.json").write_text(json.dumps(state, indent=2), encoding="utf-8")
     print(json.dumps(state, indent=2))
