@@ -40,6 +40,7 @@ FLAME_PAL = {"#": "#ff8a3d", "o": "#ffd37d", "W": "#fff6d5"}
 STAR = ["..#..", ".###.", "#####", ".###.", "#.#.#"]
 PR = ["##...", "#....", "###..", "..#..", "..###"]
 ISSUE = [".###.", "#...#", "#.#.#", "#...#", ".###."]
+PERSON = ["..#..", ".###.", "..#..", ".###.", "#####"]
 REPO = ["#####", "#...#", "#####", "#...#", "#####"]
 
 
@@ -92,7 +93,7 @@ def build_stats(stats):
     # --- bottom row: stars · prs · issues · repos
     row_y = 148
     items = [(STAR, GOLD, f"{stats.get('stars', 0)} STARS"), (PR, PURPLE, f"{stats.get('prs', 0)} PRS"),
-             (ISSUE, TEAL, f"{stats.get('issues', 0)} ISSUES"), (REPO, ICE, f"{stats.get('repos', 0)} REPOS")]
+             (PERSON, TEAL, f"{stats.get('followers', 0)} FOLLOWERS"), (REPO, ICE, f"{stats.get('repos', 0)} REPOS")]
     total_w = sum(5 * 1.4 + 6 + caps_width(t) * 1.1 for _, _, t in items) + 16 * (len(items) - 1)
     x = (w - total_w) / 2
     for icon, colour, label in items:

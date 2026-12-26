@@ -44,11 +44,8 @@ That little snake on the roof is Byte. He eats my contributions one square at a 
   <summary><img src="./assets/backpack.svg" width="21" align="center" alt=""> &nbsp;<strong>Backpack</strong> · GitHub stats</summary>
   <br>
   <p align="center">
-    <img width="340" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=moneygoyal02&amp;count_private=true&amp;theme=react&amp;border_radius=10&amp;background=10162E&amp;border=323F62&amp;stroke=323F62&amp;ring=C1A3FF&amp;fire=FFCA71&amp;currStreakNum=F0F5FF&amp;sideNums=ECF1FF&amp;currStreakLabel=71F6CD&amp;sideLabels=71F6CD&amp;dates=B7C4E1" alt="Contribution count, current streak and longest streak">
-    <img width="322" src="https://github-readme-stats-salesp07.vercel.app/api?username=moneygoyal02&amp;count_private=true&amp;show_icons=true&amp;theme=react&amp;rank_icon=github&amp;border_radius=10&amp;bg_color=10162E&amp;title_color=71F6CD&amp;text_color=D3DDF7&amp;icon_color=BEA6FF&amp;border_color=323F62&amp;ring_color=BEA6FF" alt="Money Goyal’s GitHub activity">
-  </p>
-  <p align="center">
-    <img width="322" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=moneygoyal02&amp;hide=HTML&amp;langs_count=8&amp;layout=compact&amp;theme=react&amp;border_radius=10&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats&amp;bg_color=10162E&amp;title_color=71F6CD&amp;text_color=D3DDF7&amp;border_color=323F62" alt="Most used languages on GitHub">
+    <img width="340" src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/stats.svg" alt="GitHub stats: total contributions, current and longest streak, stars, pull requests, followers, repositories. Rendered hourly from the GitHub API.">
+    <img width="340" src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/languages.svg" alt="Most used languages across my public repositories, by bytes of code.">
   </p>
 </details>
 
