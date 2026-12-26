@@ -167,11 +167,15 @@ def layer_squares(x0=127, y0=352, size=16, pitch=24, count=42, period=3.6):
     return "".join(out)
 
 
-def layer_caption(caption, x0=127, y0=388, scale=3.2):
+def layer_caption(caption, caption2="", x0=127, y0=388, scale=3.2):
     if not caption:
         return ""
     dot = f'<rect x="{x0}" y="{y0 + 2 * scale}" width="{fmt(3 * scale)}" height="{fmt(3 * scale)}" fill="#ff6b8a" class="live"/>'
-    return dot + caps_text(caption, x0 + 5 * scale, y0, scale, "#d6def7", 'opacity=".9"')
+    out = dot + caps_text(caption, x0 + 5 * scale, y0, scale, "#d6def7", 'opacity=".9"')
+    if caption2:
+        y1 = y0 + 9 * scale
+        out += caps_text(">", x0, y1, scale, PURPLE) + caps_text(caption2, x0 + 2 * 7 * scale, y1, scale, TEAL, 'opacity=".88"')
+    return out
 
 
 # ---------------------------------------------------------------- weather / time
@@ -295,7 +299,7 @@ def build(state=None):
         + layer_byte()
         + layer_sky_objects(show_plane=weather not in ("thunder", "heavy_rain", "fog"))
         + layer_squares(y0=415 + NAME_SHIFT)
-        + layer_caption(state.get("caption", ""))
+        + layer_caption(state.get("caption", ""), state.get("caption2", ""))
         + layer_weather(weather, rng)
         + '</g>'
     )

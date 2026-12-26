@@ -11,7 +11,8 @@ import random
 import re
 from pathlib import Path
 
-from svgkit import rect, animate_discrete, fmt
+from svgkit import rect, animate_discrete, fmt, caps_text, bitmap_paths
+from pixelfont import caps_width
 
 HERE = Path(__file__).resolve().parent
 TEMPLATE = HERE / "templates" / "night.svg"
@@ -35,7 +36,52 @@ STYLE = """
  @keyframes rain{0%{transform:translate(0,-8px)}100%{transform:translate(-4px,46px)}}
  .snow{animation:snow linear infinite}
  @keyframes snow{0%{transform:translate(0,-3px)}100%{transform:translate(2px,44px)}}
+ .munch{animation:munch 2.4s steps(1) infinite}
+ @keyframes munch{0%,20%,45%,70%,100%{transform:translate(0,0)}22%,47%,72%{transform:translate(0.5px,0.5px)}}
+ .tongue{animation:tongue 3.1s steps(1) infinite}
+ @keyframes tongue{0%,88%,100%{opacity:0}89%,93%{opacity:1}}
 """
+
+AWAKE = [
+    "..HHHHH....................",
+    ".HMMMMMH...................",
+    ".HMMEMMEH..................",
+    ".HMMMMMMH..................",
+    "..DMMMMMD..................",
+    "...DMMD..........HHHH......",
+    "...DMMD........HHMMMMH.....",
+    "...DMMD.......HMMMMMMMH....",
+    "...DMMDHHHHHHHMMMMDDMMMD...",
+    "...DMMMMMMMMMMMMMD..DMMD...",
+    "...DBBBBBBBBBBBBD....DD....",
+    "....DDDDDDDDDDDD...........",
+]
+AWAKE_PAL = {"H": "#a4ffce", "M": "#56f0ae", "D": "#189274", "B": "#ddffa6", "E": "#0c1531"}
+
+
+def awake_byte(fed_count):
+    """Byte awake at translate(287 17), munching a contribution square that keeps respawning."""
+    sprite = bitmap_paths(AWAKE, AWAKE_PAL, 0, 0, 1)
+    tongue = '<rect x="8" y="4" width="2" height="1" fill="#ff7aa0" class="tongue"/>'
+    # the square: full -> bitten -> nearly gone -> gone -> full again (bites from the side facing Byte)
+    sq_frames_x = [(0, 10), (0.22, 11), (0.47, 12), (0.72, 10), (0.9, 10)]
+    sq_frames_w = [(0, 4), (0.22, 3), (0.47, 2), (0.72, 0), (0.9, 4)]
+    square = (f'<rect x="10" y="1" width="4" height="4" fill="#45d6a0" stroke="#1f8a6d" stroke-width=".5">'
+              f'{animate_discrete("x", sq_frames_x, 2.4)}{animate_discrete("width", sq_frames_w, 2.4)}</rect>')
+    return f'<g transform="translate(287 17)"><g class="munch">{sprite}{tongue}</g>{square}</g>'
+
+
+def streak_hud(fed, today_count, streak):
+    if fed:
+        line1, line2 = "BYTE HAS BEEN FED", f"{streak} DAY{'S' if streak != 1 else ''} IN A ROW"
+    else:
+        line1 = "BYTE IS HUNGRY"
+        line2 = f"{streak} DAY STREAK AT RISK" if streak > 0 else "NO COMMITS YET TODAY"
+    scale = 0.9
+    w = max(caps_width(line1), caps_width(line2)) * scale
+    backing = rect(23, 2, w + 6, 19, "#10132c", 'opacity=".55" rx="1"')
+    return (backing + caps_text(line1, 26, 4, scale, "#74f7cc", 'opacity=".9"')
+            + caps_text(line2, 26, 13, scale, "#dfe6ff" if fed else "#ffb3a7", 'opacity=".9"'))
 
 WINDOW_RE = re.compile(r'<rect x="(\d+)" y="(\d+)" width="(\d+)" height="(\d+)" fill="#(?:ad97ff|978def|fac675)"(?: opacity="0\.63")?/>')
 BUILDING_RE = re.compile(r'<rect x="(\d+)" y="(\d+)" width="(\d+)" height="(\d+)" fill="#(33336e|11152f)"/>')
@@ -141,11 +187,24 @@ def build(state=None):
         svg = svg.replace("</style>", ".tw{opacity:.3}</style>", 1)
     if state.get("days"):
         svg = commit_windows(svg, state["days"], rng)
-    # Byte breathes
+    fed = state.get("fed_today")
     snake_open = '<g transform="translate(287 21) scale(1)" >'
     start = svg.index(snake_open) + len(snake_open)
     end = svg.index("</g>", start)
-    svg = svg[:start] + '<g class="breathe">' + svg[start:end] + "</g>" + svg[end:]
+    if fed:
+        # awake and eating: drop the sleeping sprite and the Z's
+        svg = svg[:start - len(snake_open)] + svg[end + len("</g>"):]
+        svg = re.sub(r'<g transform="translate\(\d+ \d+\) scale\([\d.]+\)" ><g class="zzz".*?</g></g>', "", svg, flags=re.S)
+        svg = svg[: -len("</svg>")] + awake_byte(state.get("today_count", 0)) + "</svg>"
+    else:
+        # asleep and hungry: Byte breathes, the Z's grow
+        svg = svg[:start] + '<g class="breathe">' + svg[start:end] + "</g>" + svg[end:]
+        if fed is False:
+            svg = (svg.replace('translate(295 16) scale(0.62)', 'translate(295 14) scale(0.85)')
+                      .replace('translate(300 11) scale(0.77)', 'translate(301 8) scale(1.05)')
+                      .replace('translate(305 6) scale(0.9199999999999999)', 'translate(307 1) scale(1.25)'))
+    if fed is not None:
+        svg = svg[: -len("</svg>")] + streak_hud(fed, state.get("today_count", 0), state.get("streak", 0)) + "</svg>"
     plane = ('<g transform="translate(-8 7)"><g class="plane">' + rect(0, 0, 2, 0.8, "#aeb8ea")
              + '<rect x="-0.9" y="0" width="0.8" height="0.8" fill="#ff7272" class="nav"/></g></g>')
     star = '<g transform="translate(150 3)"><g class="shower">'

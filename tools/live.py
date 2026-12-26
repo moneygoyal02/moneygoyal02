@@ -206,6 +206,44 @@ def fetch_stats(token, local):
     }
 
 
+def fetch_latest_push(token):
+    """Most recent public PushEvent -> (repo name, age label) or None."""
+    headers = {"Authorization": f"Bearer {token}"} if token else {}
+    events = json.loads(get(f"https://api.github.com/users/{LOGIN}/events/public?per_page=100", headers))
+    for ev in events:
+        if ev.get("type") != "PushEvent" or ev["repo"]["name"].lower() == f"{LOGIN}/{LOGIN}".lower():
+            continue  # pushes to the profile repo itself are not interesting
+        repo = ev["repo"]["name"].split("/", 1)[-1]
+        when = dt.datetime.fromisoformat(ev["created_at"].replace("Z", "+00:00"))
+        age = dt.datetime.now(dt.timezone.utc) - when
+        minutes = int(age.total_seconds() // 60)
+        if minutes < 60:
+            label = f"{max(minutes, 1)}M AGO"
+        elif minutes < 48 * 60:
+            label = f"{minutes // 60}H AGO"
+        else:
+            label = f"{minutes // (60 * 24)}D AGO"
+        return repo, label, minutes
+    return None
+
+
+def byte_state(days, stats, local):
+    """fed_today / today_count / streak from the calendar (and the stats streak when available)."""
+    today = local.date().isoformat()
+    by_date = {d["date"]: d for d in days}
+    today_count = int(by_date.get(today, {}).get("count", 0) or by_date.get(today, {}).get("level", 0))
+    if stats:
+        streak = int(stats["current"]["n"])
+    else:  # fallback: count active days back from today / yesterday using levels
+        active = {d["date"] for d in days if (d.get("count") or d.get("level"))}
+        day = local.date() if today in active else local.date() - dt.timedelta(days=1)
+        streak = 0
+        while day.isoformat() in active:
+            streak += 1
+            day -= dt.timedelta(days=1)
+    return {"fed_today": today_count > 0, "today_count": today_count, "streak": streak}
+
+
 def main():
     local = now_local()
     state = {"phase": "evening", "weather": "clear", "moon_phase": round(moon_phase(local), 4),
@@ -235,6 +273,15 @@ def main():
             state["stats"] = {k: v for k, v in stats.items() if k != "languages"}
         except Exception as exc:
             print("stats unavailable:", exc)
+    try:
+        latest = fetch_latest_push(token)
+        if latest:
+            repo, age, minutes = latest
+            state["latest_push"] = {"repo": repo, "age": age}
+            state["caption2"] = (f"PUSHING TO {repo.upper()} · {age}" if minutes < 6 * 60 else f"LAST PUSH: {repo.upper()} · {age}")
+    except Exception as exc:
+        print("events unavailable:", exc)
+    state.update(byte_state(days, stats, local))
     DIST.mkdir(parents=True, exist_ok=True)
     if stats:
         (DIST / "stats.svg").write_text(cards.build_stats(stats), encoding="utf-8")
