@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/rooftop.svg" width="100%" alt="Money Goyal and Byte on a rooftop in Bathinda, India. The scene shows local weather and a calculated sky at the time of the last update. The ringed planet is imaginary.">
 </p>
 
-<p align="center"><sub>The stars and Moon are plotted for Bathinda at the time shown on the rooftop. The ringed planet is imaginary.</sub></p>
-
 <p align="center">
   <a href="https://www.moneygoyal.in/"><img src="./assets/portfolio.svg" width="32%" alt="Me"></a>
   <a href="https://www.linkedin.com/in/money-goyal"><img src="./assets/linkedin.svg" width="32%" alt="LinkedIn"></a>
