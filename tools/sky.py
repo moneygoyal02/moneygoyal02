@@ -80,7 +80,7 @@ STARS = [
     ("PHECDA", (11, 53, 50), (53, 42), 2.44, "#ffffff", "UMA"),
     ("ALDERAMIN", (21, 18, 35), (62, 35), 2.45, "#ffffff", "CEP"),
     ("NAVI", (0, 56, 43), (60, 43), 2.47, "#dfe9ff", "CAS"),
-    ("GIENAH", (20, 46, 13), (33, 58), 2.48, "#ffe9b8", "CYG"),
+    ("ALJANAH", (20, 46, 13), (33, 58), 2.48, "#ffe9b8", "CYG"),  # epsilon Cygni, not Gienah in Corvus
     ("MARKAB", (23, 4, 46), (15, 12), 2.49, "#dfe9ff", "PEG"),
     ("MENKAR", (3, 2, 17), (4, 5), 2.53, "#ffb48a", "CET"),
     ("ZOSMA", (11, 14, 6), (20, 31), 2.56, "#ffffff", "LEO"),
@@ -107,7 +107,7 @@ LINES = [
     ("ORI", ["SAIPH", "RIGEL"]), ("ORI", ["BELLATRIX", "MEISSA", "BETELGEUSE"]),
     ("UMA", ["DUBHE", "MERAK", "PHECDA", "MEGREZ", "DUBHE"]), ("UMA", ["MEGREZ", "ALIOTH", "MIZAR", "ALKAID"]),
     ("CAS", ["CAPH", "SCHEDAR", "NAVI", "RUCHBAH", "SEGIN"]),
-    ("CYG", ["DENEB", "SADR", "ALBIREO"]), ("CYG", ["GIENAH", "SADR", "DELTA CYG"]),
+    ("CYG", ["DENEB", "SADR", "ALBIREO"]), ("CYG", ["ALJANAH", "SADR", "DELTA CYG"]),
     ("SCO", ["DSCHUBBA", "ANTARES", "SARGAS", "SHAULA"]),
     ("LEO", ["REGULUS", "ALGIEBA", "ZOSMA", "DENEBOLA", "REGULUS"]),
     ("GEM", ["CASTOR", "POLLUX"]), ("GEM", ["POLLUX", "ALHENA"]),
@@ -159,12 +159,68 @@ def alt_az(ra_deg, dec_deg, jd, lat, lon):
     return alt, az
 
 
-def star_radec(star):
+def precess(ra_deg, dec_deg, jd):
+    """Catalogue position (J2000) -> mean equator and equinox of the date (IAU 1976)."""
+    t = (jd - 2451545.0) / 36525
+    unit = math.radians(1 / 3600)
+    zeta = (2306.2181 * t + 0.30188 * t * t) * unit
+    z = (2306.2181 * t + 1.09468 * t * t) * unit
+    theta = (2004.3109 * t - 0.42665 * t * t) * unit
+    ra, dec = math.radians(ra_deg) + zeta, math.radians(dec_deg)
+    a = math.cos(dec) * math.sin(ra)
+    b = math.cos(theta) * math.cos(dec) * math.cos(ra) - math.sin(theta) * math.sin(dec)
+    c = math.sin(theta) * math.cos(dec) * math.cos(ra) + math.cos(theta) * math.sin(dec)
+    return math.degrees(math.atan2(a, b) + z) % 360, math.degrees(math.asin(max(-1, min(1, c))))
+
+
+def star_radec(star, jd=None):
+    """RA/Dec in degrees: J2000 as catalogued, or precessed to the date when jd is given."""
     (h, m, s), (dd, dm) = star[1], star[2]
     ra = 15 * (h + m / 60 + s / 3600)
     sign = -1 if (dd < 0 or (dd == 0 and dm < 0)) else 1
     dec = sign * (abs(dd) + abs(dm) / 60)
-    return ra, dec
+    return (ra, dec) if jd is None else precess(ra, dec, jd)
+
+
+# https://ssd.jpl.nasa.gov/planets/approx_pos.html — table 1, J2000 ecliptic, 1800-2050.
+# a (au), e, inclination, mean longitude, longitude of perihelion, longitude of node; then rates per century.
+EARTH = ((1.00000261, 0.01671123, -0.00001531, 100.46457166, 102.93768193, 0.0),
+         (0.00000562, -0.00004392, -0.01294668, 35999.37244981, 0.32327364, 0.0))
+PLANETS = {  # name -> (elements, rates, typical magnitude, colour)
+    "VENUS": ((0.72333566, 0.00677672, 3.39467605, 181.97909950, 131.60246718, 76.67984255),
+              (0.00000390, -0.00004107, -0.00078890, 58517.81538729, 0.00268329, -0.27769418), -4.1, "#fff6dd"),
+    "MARS": ((1.52371034, 0.09339410, 1.84969142, -4.55343205, -23.94362959, 49.55953891),
+             (0.00001847, 0.00007882, -0.00813131, 19140.30268499, 0.44441088, -0.29257343), 0.3, "#ff9f7a"),
+    "JUPITER": ((5.20288700, 0.04838624, 1.30439695, 34.39644051, 14.72847983, 100.47390909),
+                (-0.00011607, -0.00013253, -0.00183714, 3034.74612775, 0.21252668, 0.20469106), -2.3, "#ffe3b0"),
+    "SATURN": ((9.53667594, 0.05386179, 2.48599187, 49.95424423, 92.59887831, 113.66242448),
+               (-0.00125060, -0.00050991, 0.00193609, 1222.49362201, -0.41897216, -0.28867794), 0.8, "#ffd37d"),
+}
+
+
+def _heliocentric(elements, rates, t):
+    a, e, inc, mean_long, peri, node = (value + rate * t for value, rate in zip(elements, rates))
+    mean = math.radians((mean_long - peri + 180) % 360 - 180)
+    ecc = mean + e * math.sin(mean)
+    for _ in range(8):
+        ecc -= (ecc - e * math.sin(ecc) - mean) / (1 - e * math.cos(ecc))
+    x, y = a * (math.cos(ecc) - e), a * math.sqrt(1 - e * e) * math.sin(ecc)
+    w, o, i = math.radians(peri - node), math.radians(node), math.radians(inc)
+    cw, sw, co, so, ci, si = math.cos(w), math.sin(w), math.cos(o), math.sin(o), math.cos(i), math.sin(i)
+    return ((cw * co - sw * so * ci) * x + (-sw * co - cw * so * ci) * y,
+            (cw * so + sw * co * ci) * x + (-sw * so + cw * co * ci) * y,
+            sw * si * x + cw * si * y)
+
+
+def planet_radec(name, jd):
+    """Geocentric RA/Dec of the date, in degrees. Approximate, without light time or aberration."""
+    t = (jd - 2451545.0) / 36525
+    earth = _heliocentric(*EARTH, t)
+    planet = _heliocentric(*PLANETS[name][:2], t)
+    x, y, z = (p - e for p, e in zip(planet, earth))
+    eps = math.radians(23.43928)
+    y, z = y * math.cos(eps) - z * math.sin(eps), y * math.sin(eps) + z * math.cos(eps)
+    return precess(math.degrees(math.atan2(y, x)) % 360, math.degrees(math.atan2(z, math.hypot(x, y))), jd)
 
 
 def moon_radec(jd):
@@ -202,13 +258,14 @@ def project(alt, az):
 def visible_sky(when_utc, lat, lon):
     jd = julian_date(when_utc)
     out = {}
-    for star in STARS:
-        ra, dec = star_radec(star)
+    catalogue = [(star[0], star_radec(star, jd), star[3], star[4], star[5]) for star in STARS]
+    catalogue += [(name, planet_radec(name, jd), PLANETS[name][2], PLANETS[name][3], None) for name in PLANETS]
+    for name, (ra, dec), mag, colour, con in catalogue:
         alt, az = alt_az(ra, dec, jd, lat, lon)
         if alt < 2 or not (AZ_MIN - 3 <= az <= AZ_MAX + 3):
             continue
         x, y = project(alt, az)
-        out[star[0]] = {"x": x, "y": y, "mag": star[3], "colour": star[4], "con": star[5], "alt": alt, "az": az}
+        out[name] = {"x": x, "y": y, "mag": mag, "colour": colour, "con": con, "alt": alt, "az": az}
     ra, dec = moon_radec(jd)
     alt, az = alt_az(ra, dec, jd, lat, lon)
     moon = None
@@ -221,13 +278,25 @@ def visible_sky(when_utc, lat, lon):
 # ------------------------------------------------------------------ rendering
 SPARK = "M3 0h1v2h1v1h2v1H5v1H4v2H3V5H2V4H0V3h2V2h1Z"
 
+CAPTION_ROWS = (105, 335, 1155, 460)     # strip of squares + the two status lines under the name
+
 KEEP_OUT = [  # boxes where labels must not go (name block, planet, astronaut/building)
-    (100, 150, 1150, 450), (1260, 10, 1590, 320), (1540, 160, 2172, 724),
+    (85, 128, 1175, 454), (1260, 10, 1590, 320), (1530, 160, 2172, 724),
+    (1170, 340, 2172, 724), (1650, 100, 2172, 724), (1870, 0, 2172, 724),
 ]
 
 
 def _in_keep_out(x, y):
     return any(x0 <= x <= x1 and y0 <= y <= y1 for x0, y0, x1, y1 in KEEP_OUT)
+
+
+def _label_fits(x, y, width, height, obstacles):
+    """Check the whole pixel label, not just the star or the midpoint of its name."""
+    pad = 5
+    left, top, right, bottom = x - pad, y - pad, x + width + pad, y + height + pad
+    return (left > 0 and right < WIDTH and top > 0 and bottom < HORIZON_Y
+            and not any(left < x1 and right > x0 and top < y1 and bottom > y0
+                        for x0, y0, x1, y1 in obstacles))
 
 
 def layer_sky(when_utc, lat, lon, phase="evening", weather="clear", moon_phase=0.5, rng=None):
@@ -238,7 +307,16 @@ def layer_sky(when_utc, lat, lon, phase="evening", weather="clear", moon_phase=0
     stars, moon = visible_sky(when_utc, lat, lon)
     limit = 1.3 if phase in ("dawn", "dusk") else 3.5
     dim = weather in ("overcast", "fog", "rain", "heavy_rain", "thunder", "snow")
-    out = ['<g id="realsky" style="opacity:%s">' % ("0.35" if dim else "1")]
+    # Draw the instrument overlay behind the skyline, roof, planet and the name block.
+    # The background is a single painting, so use a sky-shaped clipping silhouette.
+    horizon = ("M0 0H1970L1920 87L1730 162L1684 184L1604 177L1534 256"
+               "L1517 319L1400 313L1338 364L1176 411L1080 453L945 484H0Z")
+    cutout = ("M0 0H2172V505H0Z M90 132H1170V450H90Z "
+              "M1290 166a142 142 0 1 0 284 0a142 142 0 1 0 -284 0Z")
+    out = [f'<defs><clipPath id="horizon"><path d="{horizon}"/></clipPath>',
+           f'<clipPath id="clearview"><path d="{cutout}" clip-rule="evenodd"/></clipPath></defs>',
+           '<g clip-path="url(#horizon)"><g id="realsky" clip-path="url(#clearview)" '
+           'style="opacity:%s">' % ("0.35" if dim else "1")]
     # constellation lines (both ends visible)
     drawn_cons = set()
     for con, chain in LINES:
@@ -254,8 +332,10 @@ def layer_sky(when_utc, lat, lon, phase="evening", weather="clear", moon_phase=0
     for name, s in sorted(stars.items(), key=lambda kv: kv[1]["mag"]):
         if s["mag"] > limit:
             continue
-        count += 1
+        count += name not in PLANETS
         x, y = round(s["x"], 1), round(s["y"], 1)
+        if CAPTION_ROWS[0] <= x <= CAPTION_ROWS[2] and CAPTION_ROWS[1] <= y <= CAPTION_ROWS[3]:
+            continue
         delay = -rng.uniform(0, 4)
         dur = rng.uniform(2.8, 5.5)
         if s["mag"] < 0.6:
@@ -273,23 +353,27 @@ def layer_sky(when_utc, lat, lon, phase="evening", weather="clear", moon_phase=0
             out.append(rect(x - 2, y - 2, 4, 4, s["colour"], 'opacity=".75"'))
         if s["mag"] <= 1.3 and not _in_keep_out(x, y) and len(labels) < 8:
             labels.append((name, x, y))
+    obstacles = list(KEEP_OUT)
+    printed = []
     for name, x, y in labels:
         lw = caps_width(name) * 1.9
-        lx = x + 14
-        if lx + lw > WIDTH - 10:
-            lx = x - 14 - lw
-        if lx < 10 or y < 16:
-            continue
-        out.append(caps_text(name, lx, y - 6, 1.9, "#c3cff7", 'opacity=".85"'))
+        for lx, ly in ((x+14, y-6), (x-14-lw, y-6), (x-lw/2, y-25), (x-lw/2, y+14)):
+            if _label_fits(lx, ly, lw, 14, obstacles):
+                out.append(caps_text(name, lx, ly, 1.9, "#c3cff7", 'opacity=".85"'))
+                obstacles.append((lx, ly, lx+lw, ly+14))
+                printed.append(name)
+                break
     # constellation names near their centroid
-    for con in drawn_cons:
+    for con in sorted(drawn_cons):
         pts = [s for s in stars.values() if s["con"] == con]
         cx = sum(p["x"] for p in pts) / len(pts)
         cy = min(p["y"] for p in pts) - 26
         label = CONSTELLATION_NAMES.get(con, con)
-        lx = cx - caps_width(label) * 1.7 / 2
-        if not _in_keep_out(cx, cy) and 10 < lx < WIDTH - caps_width(label) * 1.7 - 10 and cy > 8:
+        lw = caps_width(label) * 1.7
+        lx = cx - lw / 2
+        if _label_fits(lx, cy, lw, 12, obstacles):
             out.append(caps_text(label, lx, cy, 1.7, "#9fb0e8", 'opacity=".75"'))
+            obstacles.append((lx, cy, lx+lw, cy+12))
     # the real Moon with its phase
     if moon is not None:
         r = 18
@@ -300,9 +384,9 @@ def layer_sky(when_utc, lat, lon, phase="evening", weather="clear", moon_phase=0
         out.append(f'<g transform="translate({fmt(mx)} {fmt(my)})"><circle r="{r + 9}" fill="#e9f3ff" fill-opacity=".08"/>'
                    f'<circle r="{r}" fill="#e9f3ff"/><circle cx="4" cy="-4" r="3" fill="#ffffff"/><circle cx="-5" cy="3" r="2.5" fill="#c9d4f5"/>'
                    f'<circle cx="{fmt(direction * offset)}" r="{r + 0.5}" fill="#0b1238" fill-opacity=".95"/></g>')
-        if not _in_keep_out(mx, my):
+        if _label_fits(mx + r + 10, my - 6, caps_width('MOON') * 1.9, 14, obstacles):
             out.append(caps_text("MOON", mx + r + 10, my - 6, 1.9, "#c3cff7", 'opacity=".85"'))
-    out.append("</g>")
+    out.append("</g></g>")
     info = {"stars": count, "constellations": sorted(CONSTELLATION_NAMES.get(c, c) for c in drawn_cons),
-            "moon_up": moon is not None, "labels": [l[0] for l in labels]}
+            "planets": sorted(n for n in stars if n in PLANETS), "moon_up": moon is not None, "labels": printed}
     return "".join(out), info

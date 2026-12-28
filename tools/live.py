@@ -1,9 +1,9 @@
-"""Render the live rooftop + skyline into dist/ (run hourly by .github/workflows/live.yml).
+"""Render the live rooftop, calendar and archive into dist/ for the live workflow.
 
   python tools/live.py            -> dist/rooftop.svg, dist/night.svg, dist/state.json
 
-Sources (all failures degrade gracefully to the plain evening scene):
-  * Open-Meteo (no key): current weather + today's sunrise/sunset for Bathinda.
+Sources (in CI, a missing history or calendar stops publication to preserve the last good snapshot):
+  * Open-Meteo (no key): current weather for Bathinda.
   * GitHub GraphQL (GITHUB_TOKEN) or, without a token, the public contributions page: the last year of days.
 Standard library only.
 """
@@ -14,6 +14,8 @@ import math
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -254,18 +256,35 @@ def age_label(when):
 
 
 # ------------------------------------------------------------------ Byte's diary
-def load_live_file(token, name):
-    """Previous version of a file on the live branch (carried forward run to run)."""
-    try:
-        if token:
-            data = json.loads(get(f"https://api.github.com/repos/{LOGIN}/{LOGIN}/contents/{name}?ref=live",
-                                  {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}))
-            import base64
-            return base64.b64decode(data["content"]).decode("utf-8")
-        return get(f"https://raw.githubusercontent.com/{LOGIN}/{LOGIN}/live/{name}")
-    except Exception as exc:
-        print(f"no previous {name}:", exc)
-        return None
+class LiveFileUnavailable(RuntimeError):
+    """The live branch could not be read. Not the same as the file not existing yet."""
+
+
+def load_live_file(token, name, attempts=4):
+    """Previous version of a file on the live branch, or None only if GitHub says it does not exist (404).
+
+    Any other failure is retried and then raised: treating it as "no file" would publish an empty
+    history over the real one.
+    """
+    if token:
+        url = f"https://api.github.com/repos/{LOGIN}/{LOGIN}/contents/{name}?ref=live"
+        headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github.raw+json"}
+    else:
+        url = f"https://raw.githubusercontent.com/{LOGIN}/{LOGIN}/live/{name}"
+        headers = {}
+    error = None
+    for attempt in range(attempts):
+        try:
+            return get(url, headers)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                return None
+            error = exc
+        except OSError as exc:  # URLError, timeouts, dropped connections
+            error = exc
+        if attempt < attempts - 1:
+            time.sleep(2 ** attempt)
+    raise LiveFileUnavailable(f"{name}: {error}")
 
 
 def _time_of_day(hour):
@@ -316,10 +335,11 @@ def diary_line(date_iso, entry, is_today):
 
 
 def update_diary(token, state, local, today_count, today_repos):
-    try:
-        diary = json.loads(load_live_file(token, "diary.json") or "{}")
-    except Exception:
-        diary = {}
+    previous = load_live_file(token, "diary.json")
+    diary = {} if previous is None else json.loads(previous)
+    # This profile already has a diary. Even a 404 can be transient during a branch update.
+    if token and (not isinstance(diary, dict) or not diary):
+        raise LiveFileUnavailable("No saved diary; refusing to replace the live archive.")
     today = local.date().isoformat()
     entry = diary.get(today, {"weather": [], "temps": [], "repos": [], "count": 0, "streak": 0})
     if state.get("weather_label"):
@@ -379,6 +399,8 @@ def main():
         print("contributions unavailable:", exc)
         days = []
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token and not days:
+        raise LiveFileUnavailable("No contribution calendar; keep the last valid Byte state.")
     stats = None
     if token:
         try:
@@ -398,10 +420,8 @@ def main():
     except Exception as exc:
         print("repos unavailable:", exc)
     state.update(byte_state(days, stats, local))
-    try:
-        state["diary_days"] = update_diary(token, state, local, state["today_count"], today_repos)
-    except Exception as exc:
-        print("diary unavailable:", exc)
+    # Deliberately not caught: failing here leaves the last published branch, and its diary, untouched.
+    state["diary_days"] = update_diary(token, state, local, state["today_count"], today_repos)
     DIST.mkdir(parents=True, exist_ok=True)
     if stats:
         (DIST / "stats.svg").write_text(cards.build_stats(stats), encoding="utf-8")
@@ -409,6 +429,8 @@ def main():
     else:
         for name in ("stats.svg", "languages.svg"):
             previous = load_live_file(token, name)
+            if token and not previous:
+                raise LiveFileUnavailable(f"Could not restore {name}; keep the last full render.")
             if previous:
                 (DIST / name).write_text(previous, encoding="utf-8")
                 print("carried forward", name)
