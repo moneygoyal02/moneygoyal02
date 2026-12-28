@@ -2,12 +2,7 @@
   <img src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/rooftop.svg" width="100%" alt="Money Goyal and Byte on a rooftop in Bathinda, India. The scene shows local weather and a calculated sky at the time of the last update. The ringed planet is imaginary.">
 </p>
 
-<p align="center"><sub><strong>Rooftop Chronoscope</strong> · Step back through Bathinda’s weather or ahead into the night sky.</sub></p>
-
-<p align="center">
-  <a href="https://github.com/moneygoyal02/moneygoyal02/blob/live/chronoscope/replay.md"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/chronoscope/rewind-control-small.svg"><img width="49%" src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/chronoscope/rewind-control.svg" alt="Rewind: explore the last 24 completed hours of weather in Bathinda"></picture></a>
-  <a href="https://github.com/moneygoyal02/moneygoyal02/blob/live/chronoscope/sky.md"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/chronoscope/night-control-small.svg"><img width="49%" src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/chronoscope/night-control.svg" alt="Night dial: explore six upcoming sky maps for Bathinda"></picture></a>
-</p>
+<p align="center"><sub>The stars and Moon are plotted for Bathinda at the time shown on the rooftop. The ringed planet is imaginary.</sub></p>
 
 <p align="center">
   <a href="https://www.moneygoyal.in/"><img src="./assets/portfolio.svg" width="32%" alt="Me"></a>
