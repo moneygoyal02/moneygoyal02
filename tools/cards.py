@@ -1,6 +1,6 @@
 """Pixel-style GitHub stat cards rendered from data the hourly Action collects (no third-party servers).
 
-build_stats(stats)     -> stats.svg      contributions, current / longest streak, stars · PRs · issues · repos
+build_stats(stats)     -> stats.svg      contributions, current / longest streak, stars · PRs · repos
 build_languages(stats) -> languages.svg  most used languages with a segmented bar
 
 stats = {
@@ -40,7 +40,6 @@ FLAME_PAL = {"#": "#ff8a3d", "o": "#ffd37d", "W": "#fff6d5"}
 STAR = ["..#..", ".###.", "#####", ".###.", "#.#.#"]
 PR = ["##...", "#....", "###..", "..#..", "..###"]
 ISSUE = [".###.", "#...#", "#.#.#", "#...#", ".###."]
-PERSON = ["..#..", ".###.", "..#..", ".###.", "#####"]
 REPO = ["#####", "#...#", "#####", "#...#", "#####"]
 
 
@@ -93,7 +92,7 @@ def build_stats(stats):
     # --- bottom row: stars · prs · issues · repos
     row_y = 148
     items = [(STAR, GOLD, f"{stats.get('stars', 0)} STARS"), (PR, PURPLE, f"{stats.get('prs', 0)} PRS"),
-             (PERSON, TEAL, f"{stats.get('followers', 0)} FOLLOWERS"), (REPO, ICE, f"{stats.get('repos', 0)} REPOS")]
+             (REPO, ICE, f"{stats.get('repos', 0)} REPOS")]
     total_w = sum(5 * 1.4 + 6 + caps_width(t) * 1.1 for _, _, t in items) + 16 * (len(items) - 1)
     x = (w - total_w) / 2
     for icon, colour, label in items:
@@ -105,7 +104,7 @@ def build_stats(stats):
     out.append(rect(14, 12, 3, 3, "#ff6b8a", 'class="blink"'))
     out.append(caps_text(f"LIVE · {stats.get('updated', '')}", 21, 10, 0.9, DIM, 'class="d"'))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img">'
-            f'<title>GitHub stats: contributions, streaks, stars, pull requests, issues, repositories</title>'
+            f'<title>GitHub stats: contributions, streaks, stars, pull requests, repositories</title>'
             f'<style>{STYLE}</style>' + "".join(out) + '</svg>')
 
 

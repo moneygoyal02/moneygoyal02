@@ -44,7 +44,7 @@ That little snake on the roof is Byte. He eats my contributions one square at a 
   <summary><img src="./assets/backpack.svg" width="21" align="center" alt=""> &nbsp;<strong>Backpack</strong> · GitHub stats</summary>
   <br>
   <p align="center">
-    <img width="340" src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/stats.svg" alt="GitHub stats: total contributions, current and longest streak, stars, pull requests, followers, repositories. Rendered hourly from the GitHub API.">
+    <img width="340" src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/stats.svg" alt="GitHub stats: total contributions, current and longest streak, stars, pull requests, repositories. Rendered hourly from the GitHub API.">
     <img width="340" src="https://raw.githubusercontent.com/moneygoyal02/moneygoyal02/live/languages.svg" alt="Most used languages across my public repositories, by bytes of code.">
   </p>
 </details>
