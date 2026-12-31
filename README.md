@@ -14,14 +14,16 @@
 
 **[Packetloom](https://packetloom.moneygoyal.in/)** is a download manager I’m building with Rust and Tauri. If my Wi-Fi drops at 99%, I only want to download the last 1%.
 
-**[Pip Desktop](http://pip-desktop.moneygoyal.in/)** puts a time limit on Instagram, TikTok and Shorts. When it’s up, a small bird walks across your tab bar to nudge you, or closes the tab if you let it.
+**[Pip Desktop](https://pip-desktop.moneygoyal.in/)** puts a time limit on Instagram, TikTok and Shorts. When it’s up, a small bird walks across your tab bar to nudge you, or closes the tab if you let it.
 
 **[Human Anatomy 3D](https://hb.moneygoyal.in/)** is a 3D atlas of the human body that runs in your browser: 3,114 structures you can peel, section and dissect.
 
 **[Meridian](https://portfolio.moneygoyal.in/)** is a portfolio you drive: an island with a city, a mountain road and an airfield, where the east is half a day ahead of the west. Made for fun, still in progress, already drivable.
 
+**[999 PING](https://999-ping.moneygoyal.in/)** is a browser game where bad internet is your superpower. Hold Space to lag, line up your shots, and let go before 999 ping to land them all at once.
+
 <p align="center">
-  <img src="./assets/quests.svg?v=3" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%. Pip Desktop: the timer hits zero and Pip the bird walks over to close the tab. Anatomy 3D: in progress, 67%. Meridian: in progress, 80%, already drivable.">
+  <img src="./assets/quests.svg?v=4" width="100%" alt="Quest log. Paperloom: the bar fills to 100% and everything runs in your browser. Packetloom: the bar stalls at 99% when the Wi-Fi drops, reconnects, and downloads only the last 1%. Pip Desktop: the timer hits zero and Pip the bird walks over to close the tab. Anatomy 3D: in progress, 67%. Meridian: in progress, 80%, already drivable. 999 PING: the ping climbs to 998 while a robot sneaks past its frozen copy, then it reconnects and every shot lands.">
 </p>
 
 <img src="./assets/loadout.svg" width="100%" alt="Loadout">
