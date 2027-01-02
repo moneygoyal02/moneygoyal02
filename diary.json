@@ -1,0 +1,10608 @@
+{
+ "2026-12-26": {
+  "weather": [
+   [
+    9,
+    "DRIZZLE"
+   ],
+   [
+    11,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ]
+  ],
+  "temps": [
+   17,
+   19,
+   20,
+   20,
+   20,
+   20,
+   20,
+   15,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12
+  ],
+  "repos": [
+   "Packetloom"
+  ],
+  "count": 16,
+  "streak": 16
+ },
+ "2026-12-27": {
+  "weather": [
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "PARTLY CLOUDY"
+   ],
+   [
+    4,
+    "PARTLY CLOUDY"
+   ],
+   [
+    4,
+    "PARTLY CLOUDY"
+   ],
+   [
+    4,
+    "PARTLY CLOUDY"
+   ],
+   [
+    4,
+    "PARTLY CLOUDY"
+   ],
+   [
+    4,
+    "PARTLY CLOUDY"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    11,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ]
+  ],
+  "temps": [
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   16,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10
+  ],
+  "repos": [
+   "Packetloom"
+  ],
+  "count": 6,
+  "streak": 17
+ },
+ "2026-12-28": {
+  "weather": [
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ]
+  ],
+  "temps": [
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "repos": [
+   "Packetloom"
+  ],
+  "count": 10,
+  "streak": 18
+ },
+ "2026-12-29": {
+  "weather": [
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    3,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    4,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    5,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    6,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    7,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    8,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    9,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "FOG"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "FOG"
+   ],
+   [
+    12,
+    "FOG"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    13,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    16,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ]
+  ],
+  "temps": [
+   8,
+   8,
+   8,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "repos": [
+   "Packetloom"
+  ],
+  "count": 7,
+  "streak": 19
+ },
+ "2026-12-30": {
+  "weather": [
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    4,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    8,
+    "MAINLY CLEAR"
+   ],
+   [
+    8,
+    "MAINLY CLEAR"
+   ],
+   [
+    8,
+    "MAINLY CLEAR"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    8,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    9,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "PARTLY CLOUDY"
+   ],
+   [
+    20,
+    "PARTLY CLOUDY"
+   ],
+   [
+    20,
+    "PARTLY CLOUDY"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    20,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "PARTLY CLOUDY"
+   ],
+   [
+    21,
+    "PARTLY CLOUDY"
+   ],
+   [
+    21,
+    "PARTLY CLOUDY"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ]
+  ],
+  "temps": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   15,
+   15,
+   14,
+   14,
+   14,
+   14,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "repos": [
+   "Packetloom",
+   "Pip-Desktop"
+  ],
+  "count": 16,
+  "streak": 20
+ },
+ "2026-12-31": {
+  "weather": [
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    0,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "PARTLY CLOUDY"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    2,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "MAINLY CLEAR"
+   ],
+   [
+    5,
+    "PARTLY CLOUDY"
+   ],
+   [
+    5,
+    "PARTLY CLOUDY"
+   ],
+   [
+    5,
+    "PARTLY CLOUDY"
+   ],
+   [
+    5,
+    "PARTLY CLOUDY"
+   ],
+   [
+    5,
+    "PARTLY CLOUDY"
+   ],
+   [
+    5,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "PARTLY CLOUDY"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    6,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "MAINLY CLEAR"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    9,
+    "MAINLY CLEAR"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    10,
+    "PARTLY CLOUDY"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "MAINLY CLEAR"
+   ],
+   [
+    17,
+    "MAINLY CLEAR"
+   ],
+   [
+    18,
+    "MAINLY CLEAR"
+   ],
+   [
+    18,
+    "MAINLY CLEAR"
+   ],
+   [
+    18,
+    "MAINLY CLEAR"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    22,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ]
+  ],
+  "temps": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "repos": [
+   "999-ping",
+   "Packetloom",
+   "Pip-Desktop",
+   "tinydroid"
+  ],
+  "count": 54,
+  "streak": 21
+ },
+ "2027-01-01": {
+  "weather": [
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "MAINLY CLEAR"
+   ],
+   [
+    0,
+    "MAINLY CLEAR"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "CLEAR SKY"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    1,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    2,
+    "MAINLY CLEAR"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    3,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    4,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    5,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    6,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    7,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    8,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    9,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    10,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    11,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "CLEAR SKY"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    12,
+    "MAINLY CLEAR"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    13,
+    "PARTLY CLOUDY"
+   ],
+   [
+    14,
+    "PARTLY CLOUDY"
+   ],
+   [
+    14,
+    "PARTLY CLOUDY"
+   ],
+   [
+    14,
+    "PARTLY CLOUDY"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "MAINLY CLEAR"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    14,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "CLEAR SKY"
+   ],
+   [
+    15,
+    "MAINLY CLEAR"
+   ],
+   [
+    15,
+    "MAINLY CLEAR"
+   ],
+   [
+    15,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    16,
+    "MAINLY CLEAR"
+   ],
+   [
+    17,
+    "MAINLY CLEAR"
+   ],
+   [
+    17,
+    "MAINLY CLEAR"
+   ],
+   [
+    17,
+    "MAINLY CLEAR"
+   ],
+   [
+    17,
+    "MAINLY CLEAR"
+   ],
+   [
+    17,
+    "MAINLY CLEAR"
+   ],
+   [
+    17,
+    "MAINLY CLEAR"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    17,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    18,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    19,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    20,
+    "CLEAR SKY"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    21,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    22,
+    "MAINLY CLEAR"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ],
+   [
+    23,
+    "OVERCAST"
+   ]
+  ],
+  "temps": [
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   6,
+   6,
+   6,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   14,
+   14,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10
+  ],
+  "repos": [
+   "Packetloom"
+  ],
+  "count": 6,
+  "streak": 22
+ },
+ "2027-01-02": {
+  "weather": [
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    0,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    1,
+    "OVERCAST"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    2,
+    "PARTLY CLOUDY"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    3,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    4,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    5,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    6,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    7,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    8,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    9,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    10,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    11,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    12,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    13,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    14,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "OVERCAST"
+   ],
+   [
+    15,
+    "DRIZZLE"
+   ],
+   [
+    15,
+    "DRIZZLE"
+   ],
+   [
+    15,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "DRIZZLE"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    16,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    17,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "OVERCAST"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    18,
+    "PARTLY CLOUDY"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    19,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    20,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    21,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "OVERCAST"
+   ],
+   [
+    22,
+    "PARTLY CLOUDY"
+   ],
+   [
+    22,
+    "PARTLY CLOUDY"
+   ],
+   [
+    22,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "PARTLY CLOUDY"
+   ],
+   [
+    23,
+    "MAINLY CLEAR"
+   ],
+   [
+    23,
+    "MAINLY CLEAR"
+   ],
+   [
+    23,
+    "MAINLY CLEAR"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ],
+   [
+    23,
+    "CLEAR SKY"
+   ]
+  ],
+  "temps": [
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   15,
+   15,
+   15,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14
+  ],
+  "repos": [
+   "Packetloom"
+  ],
+  "count": 6,
+  "streak": 23
+ },
+ "2027-01-03": {
+  "weather": [
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ],
+   [
+    0,
+    "CLEAR SKY"
+   ]
+  ],
+  "temps": [
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12
+  ],
+  "repos": [],
+  "count": 0,
+  "streak": 23
+ }
+}

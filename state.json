@@ -1,0 +1,63 @@
+{
+  "phase": "evening",
+  "weather": "clear",
+  "moon_phase": 0.8247,
+  "seed": 72,
+  "generated": "2027-01-03T00:40+05:30",
+  "sun_altitude": -82.5,
+  "temp": 12,
+  "weather_label": "CLEAR SKY",
+  "caption": "BATHINDA \u00b7 00:40 \u00b7 12\u00b0C \u00b7 CLEAR SKY",
+  "days_count": 371,
+  "commits_last_year": 840,
+  "stats": {
+    "total": 1652,
+    "since": "JUL 2023",
+    "current": {
+      "n": 23,
+      "range": "DEC 11 - JAN 2"
+    },
+    "longest": {
+      "n": 23,
+      "range": "DEC 11 - JAN 2"
+    },
+    "stars": 0,
+    "prs": 14,
+    "issues": 0,
+    "repos": 21,
+    "followers": 5,
+    "updated": "3 JAN 00:40"
+  },
+  "latest_push": {
+    "repo": "Packetloom",
+    "age": "2H AGO",
+    "at": "2027-01-02T16:31+00:00"
+  },
+  "caption2": "PUSHING TO PACKETLOOM \u00b7 2H AGO",
+  "fed_today": false,
+  "today_count": 0,
+  "streak": 23,
+  "diary_days": 9,
+  "utc": "2027-01-02T19:10+00:00",
+  "lat": 30.211,
+  "lon": 74.9455,
+  "sky": {
+    "stars": 24,
+    "constellations": [
+      "CANIS MAJOR",
+      "CANIS MINOR",
+      "GEMINI",
+      "ORION",
+      "TAURUS"
+    ],
+    "planets": [
+      "JUPITER",
+      "MARS"
+    ],
+    "moon_up": false,
+    "labels": [
+      "MARS",
+      "PROCYON"
+    ]
+  }
+}
